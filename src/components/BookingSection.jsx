@@ -119,7 +119,7 @@ export default function BookingSection() {
   className="book-your-lesson-title-image"
   src="/images/kannsdethar.png"
   alt="Känns det här som något för dig?"
-/><br />
+/>
 Skicka ett DM till 
  <a href="https://instagram.com/saragungar" target="_blank" rel="noreferrer"> @saragungar</a> på Instagram, eller ett mail till min mailadress             <a href="mailto:sara@tacksam.com">sara@tacksam.com</a> så tar vi första steget. Du kommer få förslag på tider och några frågor som hjälper mig att förstå dina behov och mål. När vi har kommit överens om en tid, skickar jag en länk till lektionen via Zoom. Scrolla vidare ner för mer praktisk och teknisk information om hur sessionen går till.<br />
 
