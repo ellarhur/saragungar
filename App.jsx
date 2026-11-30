@@ -6,7 +6,7 @@ import BookingImageGallery from './src/components/BookingImageGallery.jsx'
 import Parallax from './src/components/Parallax.jsx'
 import TechnicalSection from './src/components/TechnicalSection.jsx'
 import AboutSection from './src/components/AboutSection.jsx'
-import ContactSection from './src/components/ContactSection.jsx'
+// import ContactSection from './src/components/ContactSection.jsx'
 import Footer from './src/components/Footer.jsx'
 import LoadingViolin from './src/components/LoadingViolin.jsx'
 import './src/scss/LoadingViolin.scss'
@@ -71,7 +71,6 @@ export default function App() {
         <Parallax id="parallax-2" />
         <AboutSection />
         <BookingImageGallery />
-        <ContactSection />
       </main>
       <Footer />
     </>

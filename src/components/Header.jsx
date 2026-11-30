@@ -19,13 +19,10 @@ export default function Header() {
           <a href="#presentation-section">hem</a>
         </li>
         <li className="nav-link">
-          <a href="#booking-form">boka</a>
+          <a href="#booking-section">boka</a>
         </li>
         <li className="nav-link">
           <a href="#about-section">om mig</a>
-        </li>
-        <li className="nav-link">
-          <a href="#contact-section">kontakt</a>
         </li>
       </ul>
     </header>

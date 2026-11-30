@@ -17,7 +17,6 @@ export default function Footer() {
             <li className="footer-list"><a href="#presentation-section">Gå tillbaka till toppen</a></li>
             <li className="footer-list"><a href="#booking-section">Boka din lektion</a></li>
             <li className="footer-list"><a href="#about-section">Om mig</a></li>
-            <li className="footer-list"><a href="#contact-section">Kontakt</a></li>
           </ul>
         </nav>
 

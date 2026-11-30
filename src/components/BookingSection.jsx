@@ -1,3 +1,4 @@
+/*
 import React, { useEffect, useRef } from 'react'
 
 const WIDGET_CONFIG = {
@@ -52,8 +53,10 @@ function loadSimplybookScript() {
     document.body.appendChild(script)
   })
 }
+*/
 
 export default function BookingSection() {
+  /*
   const widgetRef = useRef(null)
 
   useEffect(() => {
@@ -75,6 +78,7 @@ export default function BookingSection() {
       container.innerHTML = ''
     }
   }, [])
+  */
 
   return (
     <div className="page-container page-container--boka page-container--flush-top">
@@ -87,9 +91,11 @@ export default function BookingSection() {
       <section className="booking-section" id="booking-section">
         <div className="booking-layout">
           <div className="booking-col booking-col--text">
-            <h1>
-              Vill du utvecklas på fiol i din egen takt och i ett lugnt tempo?
-            </h1>
+            <img
+              className="booking-headline-image"
+              src="/images/utvecklasilugnt.png"
+              alt="Vill du utvecklas på fiol i din egen takt och i ett lugnt tempo?"
+            />
 
             <div className="booking-col--image booking-col--image-mobile">
               <img
@@ -108,7 +114,21 @@ export default function BookingSection() {
               </p>
               <p>Det du behöver göra är att ge dig själv tiden att utvecklas. Jag ser till att hjälpa dig nå målen.</p>
             </div>
-          </div>
+<div className="book-your-lesson">  
+<img
+  className="book-your-lesson-title-image"
+  src="/images/kannsdethar.png"
+  alt="Känns det här som något för dig?"
+/><br />
+Skicka ett DM till 
+ <a href="https://instagram.com/saragungar" target="_blank" rel="noreferrer"> @saragungar</a> på Instagram, eller ett mail till min mailadress             <a href="mailto:sara@tacksam.com">sara@tacksam.com</a> så tar vi första steget. Du kommer få förslag på tider och några frågor som hjälper mig att förstå dina behov och mål. När vi har kommit överens om en tid, skickar jag en länk till lektionen via Zoom. Scrolla vidare ner för mer praktisk och teknisk information om hur sessionen går till.<br />
+
+  </div>
+             <p className="book-your-lesson-note">
+               För att coachningen ska bli så givande och trygg som möjligt tar jag enbart emot seriösa förfrågningar och förbehåller mig rätten att tacka nej till bokningar som inte känns aktuella.
+             </p>
+
+           </div>
           <div className="booking-col booking-col--image booking-col--image-desktop">
             <img
               className="booking-image booking-image--desktop"
@@ -118,9 +138,10 @@ export default function BookingSection() {
           </div>
         </div>
       </section>
+      {/*
       <div id="booking-form"><h1>Boka din tid i bokningsschemat.</h1></div>
-
       <section className="booking-widget" ref={widgetRef} />
+      */}
     </div>
   )
 }
