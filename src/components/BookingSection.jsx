@@ -108,7 +108,7 @@ export default function BookingSection() {
             <div className="booking-body">
               <p>
                 <br />
-                Från och med hösten 2026 bjuder jag in till personlig och helt skräddarsydd onlinecoachning. Det är tjänsten för dig som spelar fiol på egen hand, eller har spelat tidigare och vill hitta tillbaka till spelglädjen.
+                Från och med vintern 2026 bjuder jag in till personlig och helt skräddarsydd onlinecoachning. Det är tjänsten för dig som spelar fiol på egen hand, eller har spelat tidigare och vill hitta tillbaka till spelglädjen.
                 <br /><br />
                 Jag använder inga färdiga mallar. Tillsammans bygger vi ett individanpassat upplägg där dina behov står i centrum.
               </p>
