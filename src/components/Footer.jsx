@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="footer-content">
         <div className="footer-brand">
           <p className="footer-title">Sara gungar</p>
-          <p className="footer-tagline">Onlineundervisning i fiol – personlig coaching anpassad efter din nivå och dina mål.</p>
+          <p className="footer-tagline">Onlinecoachning i fiol – personligt och anpassad efter dig och dina mål.</p>
         </div>
 
         <nav className="footer-nav" aria-label="Sidfotsnavigering">
@@ -35,7 +35,7 @@ export default function Footer() {
 
 
       <p className="footer-note">
-        Jag har en opolitisk och ickereligiös hållning i min undervisning.
+        Jag har en opolitisk och ickereligiös hållning i min coachning.
       </p>
 
       <p className="copyright">© {year} Sara gungar</p>

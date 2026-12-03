@@ -48,7 +48,7 @@ export default function AboutSection() {
             <img
               className="about-photo"
               src="/images/sarazusuki.jpeg"
-              alt="Sara får fiolundervisning av Shinichi Suzuki"
+              alt="Sara och Shinichi Suzuki"
             />
           </div>
         </div>
