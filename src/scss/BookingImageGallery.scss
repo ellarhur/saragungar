@@ -1,50 +1,174 @@
-/* Tre bilder efter om mig – samma bredd som about, utan about-bakgrund */
-
 .page-container--gallery {
     max-width: 1206px;
     width: 100%;
     align-self: stretch;
-    padding-left: 8px;
-    padding-right: 8px;
+    padding: 18px 8px 24px;
     box-sizing: border-box;
     background: transparent;
+}
+
+.booking-gallery__title {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto 28px;
+    mix-blend-mode: screen;
 }
 
 #booking-gallery {
-    width: calc(100% + 67px);
-    margin: 0 -34px;
-    padding: 0 11px 43px;
+    width: 100%;
+    margin: 0;
+    padding: 32px 8% 12px;
     box-sizing: border-box;
+    border: 3px solid #fff;
+    border-radius: 17px;
     background: transparent;
 }
 
-#booking-gallery .booking-gallery__row {
+#booking-gallery .booking-gallery__profile {
     display: flex;
-    flex-direction: row;
-    gap: 16px;
     align-items: center;
-    justify-content: center;
+    gap: 14px;
+    margin: 0 0 10px;
+    color: #fff;
+    text-align: left;
+    text-decoration: none;
+}
+
+#booking-gallery .booking-gallery__profile:hover {
+    color: #e6e6e6;
+}
+
+#booking-gallery .booking-gallery__profile-avatar {
+    display: block;
+    flex: 0 0 100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#booking-gallery .booking-gallery__profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+#booking-gallery .booking-gallery__profile-name {
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+#booking-gallery .booking-gallery__profile-description {
+    font-size: 1rem;
+    line-height: 1.45;
+}
+
+#booking-gallery .booking-gallery__row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
     width: 100%;
-    max-width: none;
     margin: 0 auto;
 }
 
 #booking-gallery .booking-gallery__item {
-    flex: 1 1 0;
     min-width: 0;
-    max-width: none;
+    margin: 0;
+    text-align: center;
 }
 
-#booking-gallery .booking-gallery__item img {
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-    object-fit: cover;
-    display: block;
+#booking-gallery .instagram-media {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 540px !important;
+    margin: 0 auto !important;
+}
+
+#booking-gallery .booking-gallery__item blockquote {
+    display: none;
+}
+
+#booking-gallery .booking-gallery__post-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+#booking-gallery .booking-gallery__post-link:hover {
+    color: #d3a178;
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    #booking-gallery {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    #booking-gallery .booking-gallery__row {
+        gap: 18px;
+    }
 }
 
 @media (max-width: 768px) {
+    .page-container--gallery {
+        padding: 14px 16px 24px;
+        margin-bottom: 36px;
+    }
+
+    .booking-gallery__title {
+        margin-bottom: 20px;
+    }
+
     #booking-gallery {
-        display: none;
+        padding: 22px 18px 16px;
+        border-width: 2px;
+        border-radius: 14px;
+    }
+
+    #booking-gallery .booking-gallery__profile {
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    #booking-gallery .booking-gallery__profile-avatar {
+        flex-basis: 72px;
+        width: 72px;
+        height: 72px;
+    }
+
+    #booking-gallery .booking-gallery__profile-name {
+        font-size: 1.05rem;
+    }
+
+    #booking-gallery .booking-gallery__profile-description {
+        font-size: 0.9rem;
+    }
+
+    #booking-gallery .booking-gallery__row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        max-width: 540px;
+    }
+}
+
+@media (max-width: 420px) {
+    #booking-gallery {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    #booking-gallery .booking-gallery__profile-avatar {
+        flex-basis: 58px;
+        width: 58px;
+        height: 58px;
     }
 }
